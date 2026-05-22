@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Rutine · Tu Rutina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2.3" />
+</head>
+<body>
+
+  <!-- ============ NAV (compacto) ============ -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">~</span>
+        <span class="brand-text">GYM<br/>RUTINE</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#calentamiento">Warm-up</a></li>
+        <li><a href="#rutina">Rutina</a></li>
+        <li><a href="#bloques">Fuerza/Hipertrofia</a></li>
+        <li><a href="#rotacion">Rotación</a></li>
+        <li><a href="#comidas">Comidas</a></li>
+        <li><a href="#whoop">WHOOP</a></li>
+        <li><a href="#reglas">Reglas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ HERO MINIMAL (modo gym) ============ -->
+  <header class="hero-gym">
+    <div class="hero-gym-inner">
+      <div class="today">
+        <div class="today-meta">
+          <span class="today-dot"></span>
+          <span class="today-date" id="todayDate">Hoy</span>
+        </div>
+        <h1 class="today-name" id="todayName">Push</h1>
+        <p class="today-focus" id="todayFocus">Pecho · Hombro · Tríceps</p>
+        <div class="today-stats">
+          <span><strong id="todayDuration">55–70</strong> min</span>
+          <span><strong id="todaySets">11</strong> series</span>
+          <span>RIR <strong id="todayRir">0–2</strong></span>
+        </div>
+        <a href="#rutina" class="today-cta" id="todayCta">Empezar →</a>
+      </div>
+
+      <div class="quick-days">
+        <button class="qd" data-jump="push">
+          <span class="qd-num">D1</span>
+          <span class="qd-name">Push</span>
+          <span class="qd-target">Pecho · Hombro · Tríceps</span>
+        </button>
+        <button class="qd" data-jump="pull">
+          <span class="qd-num">D2</span>
+          <span class="qd-name">Pull</span>
+          <span class="qd-target">Espalda · Bíceps</span>
+        </button>
+        <button class="qd" data-jump="lower">
+          <span class="qd-num">D3</span>
+          <span class="qd-name">Lower</span>
+          <span class="qd-target">Piernas compacto</span>
+        </button>
+        <button class="qd" data-jump="upper">
+          <span class="qd-num">D4</span>
+          <span class="qd-name">Upper</span>
+          <span class="qd-target">Polea · Unilateral · Detalle</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ CALENTAMIENTO ============ -->
+  <section id="calentamiento" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">WARM-UP</span>
+      <h2 class="section-title">Entrada en <span class="accent">calor</span></h2>
+      <p class="section-lead">
+        Antes de tocar la primera serie pesada: <strong>10–12 minutos</strong>. No es opcional ni "calentamiento mental".
+        Levantar frío con los pesos en los que querés progresar es la forma más rápida de lesionarte el hombro y perder semanas.
+      </p>
+    </div>
+
+    <div class="warmup-grid">
+      <article class="warmup-card">
+        <div class="warmup-step">01</div>
+        <h3>Cardio general · 4–5 min</h3>
+        <p class="warmup-target">Subir temperatura corporal y FC</p>
+        <ul>
+          <li>Bici estática, remoergómetro o cinta a ritmo conversacional</li>
+          <li>Hasta que <strong>transpires un poco</strong> y la respiración suba sin agitarte</li>
+          <li>No quemes piernas si después hacés Lower</li>
+        </ul>
+      </article>
+
+      <article class="warmup-card">
+        <div class="warmup-step">02</div>
+        <h3>Movilidad específica · 3–4 min</h3>
+        <p class="warmup-target">Articulaciones del día</p>
+        <ul>
+          <li><strong>Push/Upper:</strong> círculos de hombro, dislocaciones con palo/banda, T-spine en cuadrupedia</li>
+          <li><strong>Pull:</strong> dead hang 20s, scapular pull-ups, "Y-T-W" boca abajo</li>
+          <li><strong>Lower:</strong> 90/90 cadera, sentadilla profunda asistida, círculos de tobillo</li>
+        </ul>
+      </article>
+
+      <article class="warmup-card">
+        <div class="warmup-step">03</div>
+        <h3>Activación · 2 min</h3>
+        <p class="warmup-target">Despertar músculo objetivo</p>
+        <ul>
+          <li><strong>Push:</strong> 15 band pull-aparts + 10 push-ups lentos</li>
+          <li><strong>Pull:</strong> 15 face pulls con banda + 10 scapular rows</li>
+          <li><strong>Lower:</strong> 15 puente glúteo + 12 sentadillas al aire</li>
+        </ul>
+      </article>
+
+      <article class="warmup-card">
+        <div class="warmup-step">04</div>
+        <h3>Sets de aproximación · 3–4 min</h3>
+        <p class="warmup-target">Sólo en el primer compuesto del día</p>
+        <ul>
+          <li>Set 1: <strong>barra vacía o 40%</strong> del peso de trabajo × 8</li>
+          <li>Set 2: <strong>60%</strong> × 5</li>
+          <li>Set 3: <strong>80%</strong> × 3</li>
+          <li>→ ya estás listo para tu primera serie real</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="warmup-note">
+      <strong>Regla simple:</strong> los <strong>aislados</strong> (vuelos, curls, face pulls) no necesitan sets de aproximación,
+      basta con bajar el peso en la primera serie. Los <strong>compuestos pesados</strong> (banca, militar, sentadilla, remo, dominadas con lastre) sí.
+    </div>
+  </section>
+
+  <!-- ============ RUTINA (arriba) ============ -->
+  <section id="rutina" class="section section-dark">
+    <div class="section-head section-head-compact">
+      <span class="section-num">RUTINA</span>
+      <h2 class="section-title">Tu <span class="accent">rutina</span></h2>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-day="push">Día 1 · Push</button>
+      <button class="tab" data-day="pull">Día 2 · Pull</button>
+      <button class="tab" data-day="lower">Día 3 · Lower</button>
+      <button class="tab" data-day="upper">Día 4 · Upper</button>
+    </div>
+
+    <!-- ============ DAY: PUSH ============ -->
+    <div class="day-panel active" id="day-push">
+      <div class="day-header">
+        <h3>Día 1 · Push <span class="day-focus">Pecho · Hombro · Tríceps</span></h3>
+        <div class="day-meta">
+          <span>⏱ 55–70 min</span>
+          <span>🎯 11 series efectivas</span>
+          <span>🔥 RIR 0–2 (cerca del fallo, sin llegar)</span>
+        </div>
+        <p class="day-protocol">
+          <strong>Regla del día:</strong> sin superseries en pecho. Cada ejercicio individual, descanso completo entre series.
+          En los compuestos pesados quedás <strong>casi al fallo</strong> en la última rep del rango (sin llegar a fallar la técnica).
+        </p>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Press/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Press/0.jpg" alt="Press Inclinado con Mancuernas" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">A · Press Inclinado con Mancuernas <span class="ex-badge">PECHO PESADO</span></h4>
+              <div class="ex-target">Pecho superior · Hombro anterior · Tríceps</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 5–7 reps</div>
+              <div class="ex-rest">Descanso 2:30 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Banco a 30°, mancuernas a los costados del pecho, codos a 45° (no abiertos a 90°).</li>
+                <li>Bajá controlado en 2–3 segundos hasta sentir estiramiento en pectoral superior.</li>
+                <li>Empujá hacia arriba y ligeramente hacia el centro, sin chocar las mancuernas.</li>
+                <li>Apretá el pecho 1 segundo arriba sin trabar codos.</li>
+              </ol>
+              <p class="ex-progression"><strong>Pirámide:</strong> serie 1 con 7 reps, serie 2 subís ~5% y hacés 5–6. Si llegás a 7 limpio en ambas, subís peso la próxima sesión.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Banco muy inclinado (&gt;45°) → trabaja hombro, no pecho.</li>
+                <li>Rebotar abajo o no bajar completo.</li>
+                <li>Arquear lumbar exagerado.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg" alt="Press Plano con Barra" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">B · Press Plano con Barra o Mancuernas <span class="ex-badge">PECHO HIPERTROFIA</span></h4>
+              <div class="ex-target">Pecho medio · Tríceps · Hombro anterior</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 8–10 reps</div>
+              <div class="ex-rest">Descanso 2:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Acostado, omóplatos retraídos y "metidos" hacia el banco, pies firmes en el piso.</li>
+                <li>Barra a la altura del pezón. Codos a 45–60°, no a 90°.</li>
+                <li>Bajá controlado tocando suave el pecho, empujá explosivo.</li>
+                <li>No despegues el culo del banco.</li>
+              </ol>
+              <p class="ex-progression"><strong>Peso:</strong> el que te deje quedar <em>casi</em> al fallo en la rep 10 sin romper técnica. Si te sobran 2+ reps, subiste corto.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Codos abiertos → riesgo hombro.</li>
+                <li>Bajar muy rápido sin control.</li>
+                <li>No retraer omóplatos (pierde tensión).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/0.jpg" alt="Press Militar Sentado con Mancuernas" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">C · Press Militar <strong>Sentado</strong> con Mancuernas <span class="ex-badge">UNILATERAL</span></h4>
+              <div class="ex-target">Deltoides anterior · Tríceps · Estabilidad</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 6–8 reps por lado</div>
+              <div class="ex-rest">Descanso 2:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Banco a 85–90°, espalda apoyada, pies firmes en el piso.</li>
+                <li>Mancuernas a la altura de las orejas, palmas hacia adelante o ligeramente neutras.</li>
+                <li>Empujá hacia arriba sin chocar las mancuernas, codos ligeramente delante del torso.</li>
+                <li>Trabajalo unilateral: un brazo arriba, el otro espera abajo. Eso integra core y corrige asimetrías.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué sentado y con mancuernas:</strong> sacás la lumbar del riesgo, ganás rango y trabajás cada hombro por separado. Mejor que de pie para tu objetivo.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Despegar la espalda del respaldo (hiperextensión lumbar).</li>
+                <li>Bajar poco (rango parcial).</li>
+                <li>Rotar el torso para "ayudar" al brazo activo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg" alt="Vuelos Laterales Sentado" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">D · Vuelos Laterales <strong>Sentado</strong> (Mancuernas)</h4>
+              <div class="ex-target">Deltoides lateral (= ancho de hombros)</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 12–15 reps</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li><strong>Sentado</strong> en banco a 90°, mancuernas livianas, codos levemente flexionados.</li>
+                <li>Subí los brazos al costado <strong>liderando con el codo</strong>, no con la mano.</li>
+                <li>Pará a la altura del hombro (no más arriba), inclinando ligeramente la mancuerna como si vaciaras un vaso.</li>
+                <li>Bajá lento en 3 segundos. <strong>Sin impulso de cadera</strong> — el banco no te deja trampear.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué sentado:</strong> matás el impulso. Si necesitás balancearte para subir, el peso es demasiado.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Subir por encima del hombro (trabaja trapecio, no deltoide).</li>
+                <li>Mancuernas muy pesadas → técnica se rompe. Mejor 5kg limpio que 8kg trampeado.</li>
+                <li>Encogerse de hombros al subir.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown_-_Rope_Attachment/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown_-_Rope_Attachment/0.jpg" alt="Tríceps Pushdown con cuerda" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">E · Tríceps Polea Cuerda</h4>
+              <div class="ex-target">Tríceps · Hombro estabilizador</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 reps</div>
+              <div class="ex-rest">Descanso 1:30 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Polea: codos pegados al cuerpo, separá las cuerdas al final del recorrido.</li>
+                <li>Apretá tríceps 1 segundo abajo antes de subir.</li>
+                <li>Bajá controlado en 2 segundos. <strong>Sin AMRAP</strong>: dejá 1 rep en reserva en cada serie.</li>
+              </ol>
+              <p class="ex-progression"><strong>Cambio respecto al plan anterior:</strong> sin sets AMRAP al fallo. Suma fatiga local sin estímulo extra real.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Despegar codos del cuerpo en polea.</li>
+                <li>Rango parcial.</li>
+                <li>Usar el torso para empujar hacia abajo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============ DAY: PULL ============ -->
+    <div class="day-panel" id="day-pull">
+      <div class="day-header">
+        <h3>Día 2 · Pull <span class="day-focus">Espalda completa · Bíceps · Deltoides posterior</span></h3>
+        <div class="day-meta">
+          <span>⏱ 60–75 min</span>
+          <span>🎯 13 series efectivas</span>
+          <span>🔥 RIR 0–2</span>
+        </div>
+        <p class="day-protocol">
+          <strong>Regla del día:</strong> elegí <strong>dominadas SI levantás tu peso corporal limpio</strong>; si no, jalón en máquina.
+          En bíceps trabajamos las dos funciones: <em>acortamiento</em> (curl clásico) y <em>estiramiento</em> (bayesian en polea).
+        </p>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/0.jpg" alt="Dominadas o Jalón Máquina" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">A · Dominadas <em>o</em> Jalón en Máquina <span class="ex-badge">ELEGIR UNO</span></h4>
+              <div class="ex-target">Dorsal ancho · Trapecio medio · Bíceps</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 6–10 reps</div>
+              <div class="ex-rest">Descanso 2:30 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo decidir y ejecutar</h5>
+              <ol>
+                <li><strong>Dominadas:</strong> solo si hacés 6+ con tu peso, técnica limpia, sin kipping. Agarre prono, un poco más ancho que hombros, bajada controlada 2–3s.</li>
+                <li><strong>Jalón máquina:</strong> si no llegás a 6 dominadas limpias. Agarre amplio prono, tirá al pecho pensando "bajo los codos".</li>
+                <li>2 series cerca del fallo. Si en dominadas pasás de 10 limpias → sumá lastre con cinturón.</li>
+              </ol>
+              <p class="ex-progression"><strong>Cambio importante:</strong> ya no es "dominada o jalón si no llegás". Es "dominada SI levantás tu peso; jalón si no". No mezclar las dos en el mismo día.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Forzar dominadas con kipping antes de tiempo.</li>
+                <li>No bajar completo (rep parcial no cuenta).</li>
+                <li>En jalón: tirar con bíceps en vez de espalda.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Grip_Lat_Pulldown_Pronated/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/T-Bar_Row_with_Handle/0.jpg" alt="Remo Hammer (Plate Loaded)" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">B · Remo Hammer (plate-loaded) <span class="ex-badge">PESADO + REPS</span></h4>
+              <div class="ex-target">Dorsal medio · Romboides · Trapecio</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 8–10 + 10–12 reps</div>
+              <div class="ex-rest">Descanso 2:00 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Hammer Strength row (la máquina donde cargás discos y tirás). Pecho apoyado en la almohadilla.</li>
+                <li>Tirá con los codos hacia atrás, apretando omóplatos al final del recorrido.</li>
+                <li><strong>Serie 1:</strong> peso más alto, 8–10 reps casi al fallo.</li>
+                <li><strong>Serie 2:</strong> bajás ~15% el peso, 10–12 reps casi al fallo.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué Hammer y no barra:</strong> saca la lumbar del riesgo, te permite ir más pesado en el rango de espalda real. Si tu gym no tiene Hammer, usá remo en polea baja con agarre cerrado.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Despegar el pecho de la almohadilla para "ayudarse".</li>
+                <li>Rango parcial: tirá hasta que las manos lleguen cerca del torso.</li>
+                <li>Empezar el tirón con los bíceps.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/V-Bar_Pulldown/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/V-Bar_Pulldown/0.jpg" alt="Jalón Neutro con Triángulo" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">C · Jalón Neutro con <strong>Triángulo</strong></h4>
+              <div class="ex-target">Dorsal ancho · Redondo mayor · Grosor</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 reps</div>
+              <div class="ex-rest">Descanso 1:30 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li><strong>Triángulo</strong> (el agarre en V con dos asas neutras enfrentadas), no barra abierta.</li>
+                <li>Sentate, muslos bloqueados bajo el rodillo, torso ligeramente hacia atrás (~80°).</li>
+                <li>Tirá hacia la parte alta del abdomen / pecho bajo, apretando dorsales al final.</li>
+                <li>Subí controlado en 2–3s permitiendo que el omóplato se "abra" arriba.</li>
+              </ol>
+              <p class="ex-progression"><strong>Aclaración:</strong> el jalón neutro va con el triángulo chico (palmas enfrentadas), no con barra ancha. Ojo si el gym tiene varios accesorios.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Tirar con bíceps en lugar de espalda.</li>
+                <li>Inclinarte demasiado atrás (eso ya es remo, no jalón).</li>
+                <li>No estirar arriba.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Flyes/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Flyes/0.jpg" alt="Posterior Mancuerna en Banco / Face Pull" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">D · Hombro Posterior · <strong>Mancuerna en Banco Inclinado</strong> (o Face Pull)</h4>
+              <div class="ex-target">Deltoides posterior · Manguito · Postura</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 12–15 reps</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo (versión preferida: pecho apoyado)</h5>
+              <ol>
+                <li>Banco a 30°, boca abajo, pecho apoyado. Mancuernas colgando.</li>
+                <li>Codos levemente flexionados, subí los brazos hacia los costados liderando con el codo.</li>
+                <li>Pará a la altura del hombro, apretá 1s atrás. Bajá lento.</li>
+                <li><strong>Alternativa válida:</strong> face pull en polea alta con cuerda, codos altos, manos al costado de las orejas.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué mancuerna en banco:</strong> trabaja deltoide posterior con cero impulso del cuerpo. Si no tenés banco libre, face pull cumple lo mismo.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Usar mucho peso → trapecio se come el movimiento.</li>
+                <li>Subir las mancuernas hacia adelante (no a los costados).</li>
+                <li>En face pull: codos bajos lo convierten en otro remo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/0.jpg" alt="Curl Bíceps Mancuernas (acortamiento)" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">E1 · Curl Mancuernas <span class="ex-badge">ACORTAMIENTO</span></h4>
+              <div class="ex-target">Bíceps · Foco en pico contraído arriba</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 10–12 reps</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Mancuernas, codos pegados al cuerpo, palmas hacia adelante.</li>
+                <li>Subí controlado, <strong>supiná</strong> (rotá la muñeca afuera) al final del recorrido.</li>
+                <li>Apretá el pico arriba 1 segundo. Bajá lento (3s).</li>
+              </ol>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Mover el codo hacia adelante (mete hombro).</li>
+                <li>Balancear el torso.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Curl/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Curl/0.jpg" alt="Bayesian Curl Polea Baja Detrás del Cuerpo" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">E2 · <strong>Bayesian Curl</strong> en Polea Baja <span class="ex-badge">ESTIRAMIENTO</span></h4>
+              <div class="ex-target">Bíceps cabeza larga · Foco en estirado abajo</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 10–12 reps por brazo</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Polea baja, agarre individual (D-handle). Parate <strong>delante</strong> de la polea con el cable yendo hacia atrás de tu cuerpo.</li>
+                <li>El brazo queda <strong>detrás de la línea del torso</strong> — eso es lo que estira la cabeza larga del bíceps.</li>
+                <li>Curl manteniendo el codo fijo detrás del cuerpo.</li>
+                <li>Bajá lento sintiendo el estiramiento abajo. <strong>El estiramiento bajo carga es donde está la ganancia.</strong></li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué este combo:</strong> el bíceps tiene dos funciones — flexionar y "estirar" en posición alargada. Curl trabaja la primera, bayesian la segunda. Cubrís las dos.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Mover el codo hacia adelante (perdés el estiramiento).</li>
+                <li>Inclinarte para ayudarte con el torso.</li>
+                <li>Rango corto: la magia está en la parte baja.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============ DAY: LOWER ============ -->
+    <div class="day-panel" id="day-lower">
+      <div class="day-header">
+        <h3>Día 3 · Lower <span class="day-focus">Piernas mínimo viable · Core</span></h3>
+        <div class="day-meta">
+          <span>⏱ 40–50 min</span>
+          <span>🎯 8 series efectivas</span>
+          <span>🔥 RIR 1–2</span>
+        </div>
+        <p class="day-protocol">
+          <strong>Regla del día:</strong> 2 series de todo, calidad sobre cantidad. Para un cuerpo atlético
+          <em>no necesitás una "columna griega" en los pies</em>. Si la semana viene cargada de fútbol/tenis/pádel, ajustá hacia abajo, no hacia arriba.
+        </p>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg" alt="Sentadilla con Barra" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">A · Sentadilla con Barra <em>o</em> Hack Squat</h4>
+              <div class="ex-target">Cuádriceps · Glúteo · Core</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 6–8 reps</div>
+              <div class="ex-rest">Descanso 2:30 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Barra apoyada en trapecio (no en cuello). Pies al ancho de hombros, puntas ligeramente afuera.</li>
+                <li>Inhalá, apretá abdomen como si te fueran a pegar.</li>
+                <li>Bajá <strong>como si te sentaras hacia atrás y abajo</strong> hasta muslo paralelo o más.</li>
+                <li>Subí empujando el piso con los talones.</li>
+              </ol>
+              <p class="ex-progression"><strong>Sustitución:</strong> si la lumbar te molesta o estás cansado de deporte, Hack Squat cumple lo mismo con menos estrés sistémico.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Rodillas hacia adentro (valgo).</li>
+                <li>Cuarto de sentadilla.</li>
+                <li>Forzar peso cuando venís con piernas cargadas de cardio o deportes.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Romanian_Deadlift/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Romanian_Deadlift/0.jpg" alt="Peso Muerto Rumano" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">B · Peso Muerto Rumano (RDL)</h4>
+              <div class="ex-target">Isquiotibiales · Glúteos · Espalda baja</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 8–10 reps</div>
+              <div class="ex-rest">Descanso 2:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Barra colgando a la altura de las caderas, pies al ancho de cadera.</li>
+                <li>Barra pegada al cuerpo. Bisagra de cadera: <strong>culo hacia atrás</strong>, rodillas levemente flexionadas.</li>
+                <li>Bajá hasta sentir estiramiento en isquios (alrededor de la rodilla).</li>
+                <li>Subí apretando glúteos al final.</li>
+              </ol>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Confundirlo con sentadilla: <strong>no flexiones rodillas</strong>, es bisagra de cadera.</li>
+                <li>Curvar la espalda.</li>
+                <li>Separar la barra del cuerpo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg" alt="Cuádriceps Extensión" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">C · Cuádriceps Extensión <em>o</em> Zancadas</h4>
+              <div class="ex-target">Cuádriceps · Detalle / unilateral</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 10–12 reps</div>
+              <div class="ex-rest">Descanso 1:30 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Extensión: sentado en la máquina, rodillo en el tobillo. Subí controlado, apretá arriba 1s.</li>
+                <li>Alternativa zancadas: 2 series de 10 reps por pierna con mancuernas, paso largo.</li>
+              </ol>
+              <p class="ex-progression"><strong>Cómo elegir:</strong> si hiciste fútbol/tenis/correr en la semana, extensión (menos sistémica). Si venís fresco, zancadas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg" alt="Curl Femoral" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">D · Curl Femoral</h4>
+              <div class="ex-target">Isquiotibiales</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 10–12 reps</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Acostado boca abajo (o sentado, ambas variantes valen). Rodillo en el tendón de Aquiles.</li>
+                <li>Flexioná llevando el talón hacia el glúteo en 1s.</li>
+                <li>Bajá lento en 3s. No despegues la cadera.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Calf_Raises/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Calf_Raises/0.jpg" alt="Gemelos de Pie" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">E · Gemelos de Pie</h4>
+              <div class="ex-target">Gastrocnemio · Sóleo</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">2 series · 12–15 reps (1s arriba, 2s abajo)</div>
+              <div class="ex-rest">Descanso 0:45 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Parado en un step o disco, talones colgando.</li>
+                <li>Bajá talones hasta sentir estiramiento, subí lo más alto posible apretando gemelo.</li>
+                <li>Pausá 1s arriba.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============ DAY: UPPER ============ -->
+    <div class="day-panel" id="day-upper">
+      <div class="day-header">
+        <h3>Día 4 · Upper <span class="day-focus">Polea · Unilateral · Detalle · Abs</span></h3>
+
+        <div class="day-meta">
+          <span>⏱ 60–75 min</span>
+          <span>🎯 16 series efectivas</span>
+          <span>🔥 Día clave del look</span>
+        </div>
+        <p class="day-protocol">
+          <strong>Día del atlético.</strong> Casi todo en polea y unilateral: tensión constante, simetría, calidad de contracción.
+          Es lo que diferencia un físico "armado" de uno "marcado". Salís con la espalda ancha <em>como una puerta</em>.
+        </p>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Single_Arm_Lat_Pulldown/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Single_Arm_Lat_Pulldown/0.jpg" alt="Jalón Unilateral en Polea" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">A · Jalón <strong>Unilateral</strong> en Polea</h4>
+              <div class="ex-target">Dorsal ancho · V-taper · Simetría</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 reps por brazo</div>
+              <div class="ex-rest">Descanso 1:30 entre lados · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Polea alta, agarre individual (D-handle). Sentado o de rodillas en colchoneta.</li>
+                <li>Tirá hacia abajo y un poco hacia atrás, llevando el codo hasta el costado del torso.</li>
+                <li>Permití que el omóplato se estire arriba al final de cada rep — <strong>rango completo</strong>.</li>
+                <li>Mismo número de reps en ambos lados. El lado débil <em>dicta</em> cuántas hacés.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué unilateral:</strong> rango mucho más largo que el jalón bilateral. Estira y contrae el dorsal por separado, corrige asimetrías.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Rotar el torso para "ayudarse" con el otro lado.</li>
+                <li>Tirar con bíceps en vez de dorsal.</li>
+                <li>Rango corto arriba — perdés el estiramiento.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_One-Arm_Cable_Row/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_One-Arm_Cable_Row/0.jpg" alt="Remo Unilateral en Polea" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">B · Remo <strong>Unilateral</strong> en Polea</h4>
+              <div class="ex-target">Dorsal medio · Romboides · Grosor</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 reps por brazo</div>
+              <div class="ex-rest">Descanso 1:30 entre lados · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Polea baja o media, agarre individual. Posición estable (un pie adelante).</li>
+                <li>Estirá bien el brazo adelante permitiendo que el omóplato salga, <strong>buscando el estiramiento</strong>.</li>
+                <li>Tirá hacia la cadera, codo cerca del cuerpo, apretá omóplato al final.</li>
+                <li>Bajá lento (3s). Trabajalo un lado a la vez, no superponer.</li>
+              </ol>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Rotar el tronco para tirar más peso.</li>
+                <li>Rango parcial.</li>
+                <li>Tirar al pecho en vez de la cadera (mete trapecio).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Lateral_Raise/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Lateral_Raise/0.jpg" alt="Lateral Raise en Polea" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">C · Lateral Raise <strong>en Polea</strong> (Unilateral)</h4>
+              <div class="ex-target">Deltoides lateral · Tensión constante</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 12–15 reps por brazo</div>
+              <div class="ex-rest">Descanso 1:00 entre lados · RIR 0</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Polea baja al costado opuesto al brazo que trabaja (cable cruza por delante del cuerpo).</li>
+                <li>Subí el brazo al costado liderando con el codo, hasta la altura del hombro.</li>
+                <li>Bajá lento (3s), sintiendo tensión todo el recorrido.</li>
+                <li>Una serie por lado, alterná.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué polea y no mancuerna:</strong> con mancuerna, la tensión cae a cero en la posición baja. En polea, la fibra del deltoide está cargada en todo el rango. Resultado: hombro más ancho con menos peso.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Inclinar el torso para subir más alto.</li>
+                <li>Subir por encima del hombro.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Rear_Delt_Fly/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Rear_Delt_Fly/0.jpg" alt="Vuelos Laterales Reverse en Polea" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">D · Vuelos Posteriores en Polea (Reverse Fly)</h4>
+              <div class="ex-target">Deltoides posterior · Tridimensionalidad de hombro</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 12–15 reps</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Dos poleas altas cruzadas, agarrás cada D-handle con la mano opuesta.</li>
+                <li>Brazos extendidos delante del pecho, codos levemente flexionados.</li>
+                <li>Abrí los brazos hacia atrás en arco horizontal, apretando deltoide posterior.</li>
+                <li>Volvé lento. <strong>Sin involucrar trapecio</strong> (codos a la altura del hombro, no más altos).</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Curl/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Curl/0.jpg" alt="Curl Inclinado con Mancuernas" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">E · Curl Inclinado con <strong>Mancuernas</strong></h4>
+              <div class="ex-target">Bíceps · Cabeza larga estirada</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 reps</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Banco a 60°, sentado con espalda apoyada. Brazos colgando <strong>atrás del cuerpo</strong> (eso estira la cabeza larga).</li>
+                <li>Curl sin mover codos hacia adelante. Supiná al subir.</li>
+                <li>Bajá lento (3s) sintiendo el estiramiento completo abajo.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_One_Arm_Tricep_Extension/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_One_Arm_Tricep_Extension/0.jpg" alt="Tríceps Unilateral Polea Baja Overhead" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">F · Tríceps <strong>Unilateral Polea Baja</strong> (overhead)</h4>
+              <div class="ex-target">Tríceps cabeza larga · Estiramiento bajo carga</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 reps por brazo</div>
+              <div class="ex-rest">Descanso 1:00 entre lados · RIR 0–1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Cómo hacerlo</h5>
+              <ol>
+                <li>Polea baja, agarre individual. <strong>Parate de espaldas a la polea</strong>.</li>
+                <li>Llevá el brazo hacia arriba pasando por detrás de tu cabeza, codo apuntando al techo.</li>
+                <li>Desde la posición estirada (mano detrás de la espalda alta), <strong>extendé hacia arriba</strong> hasta brazo recto.</li>
+                <li>Volvé lento (3s) hasta el máximo estiramiento.</li>
+              </ol>
+              <p class="ex-progression"><strong>Por qué este ejercicio:</strong> la cabeza larga del tríceps sólo se estira completa con el brazo arriba. Es lo que le da grosor al brazo visto de costado.</p>
+            </div>
+            <div class="ex-mistakes">
+              <h5>Errores comunes</h5>
+              <ul>
+                <li>Mover el codo durante la rep.</li>
+                <li>Rango parcial (no llegar al estiramiento completo).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exercise">
+        <a class="ex-img" href="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/1.jpg" target="_blank">
+          <img src="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/0.jpg" alt="Abs en Polea + Hanging Knee Raise" loading="lazy"/>
+          <span class="ex-img-zoom">Ver ejecución →</span>
+        </a>
+        <div class="ex-body">
+          <div class="ex-head">
+            <div>
+              <h4 class="ex-name">G · Abs con <strong>Carga</strong> (Cable Crunch + Hanging Leg Raise)</h4>
+              <div class="ex-target">Recto abdominal · Oblicuos · Hipertrofia visible</div>
+            </div>
+            <div class="ex-volume">
+              <div class="ex-sets">3 series · 10–12 + 3 series · 8–12</div>
+              <div class="ex-rest">Descanso 1:00 · RIR 1</div>
+            </div>
+          </div>
+          <div class="ex-details">
+            <div class="ex-how">
+              <h5>Por qué con peso, no crunches al aire</h5>
+              <p>Los abs son <strong>como cualquier otro músculo</strong>: necesitan carga progresiva para crecer. 100 crunches al peso de tu camiseta no construyen six-pack — bajar grasa lo revela, pero <em>el músculo tiene que existir</em> debajo.</p>
+              <ol>
+                <li><strong>Cable crunch:</strong> de rodillas frente a polea alta con cuerda. Bajá llevando los codos a los muslos, redondeando la columna baja. Pesado.</li>
+                <li><strong>Hanging leg raise:</strong> colgado de la barra, subí las rodillas (o piernas rectas, si podés) hacia el pecho. Lento, sin balanceo.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ============ FUERZA + HIPERTROFIA ============ -->
+  <section id="bloques" class="section">
+    <div class="section-head">
+      <span class="section-num">BLOQUES</span>
+      <h2 class="section-title">Fuerza <span class="accent">+</span> Hipertrofia</h2>
+      <p class="section-lead">
+        El cuerpo deja de responder si siempre haces lo mismo. Alterná <strong>bloques de fuerza</strong> (menos reps, más peso)
+        y <strong>bloques de hipertrofia</strong> (más reps, peso moderado). En la práctica, dentro del mismo ejercicio podés trabajar pirámide.
+      </p>
+    </div>
+
+    <div class="blocks-grid">
+      <div class="block-card block-strength">
+        <span class="block-tag">FUERZA</span>
+        <h3>Semanas de fuerza</h3>
+        <p class="block-desc">3–6 reps por serie · RIR 0–1 · descansos largos (2:30–3:30).</p>
+        <ul>
+          <li>Compuestos pesados (Press inclinado, Sentadilla, RDL, Remo Hammer, Dominadas con lastre)</li>
+          <li><strong>2 series</strong> por ejercicio</li>
+          <li>Subir peso es la prioridad — las reps son la consecuencia</li>
+          <li>Aislados se mantienen en su rango (12–15)</li>
+        </ul>
+        <p class="block-when"><strong>Cuándo:</strong> 2–3 semanas seguidas cada mesociclo de 6.</p>
+      </div>
+
+      <div class="block-card block-hyper">
+        <span class="block-tag">HIPERTROFIA</span>
+        <h3>Semanas de hipertrofia</h3>
+        <p class="block-desc">8–12 reps por serie · RIR 1–2 · descansos moderados (1:30–2:30).</p>
+        <ul>
+          <li>Mismos ejercicios pero con peso moderado, foco en sentir el músculo</li>
+          <li><strong>2–3 series</strong> por ejercicio</li>
+          <li>Cadencia controlada: 3s bajada, 1s pausa, 1s subida</li>
+          <li>Buscás tensión total y bombeo</li>
+        </ul>
+        <p class="block-when"><strong>Cuándo:</strong> 2–3 semanas seguidas, alternadas con bloques de fuerza.</p>
+      </div>
+    </div>
+
+    <div class="pyramid-callout">
+      <div class="pyramid-head">
+        <h3>Pirámide dentro de la misma sesión</h3>
+        <p>Otra forma de mezclar fuerza e hipertrofia: en el mismo ejercicio, bajás reps y subís peso serie a serie.</p>
+      </div>
+      <div class="pyramid-rows">
+        <div class="pyramid-row">
+          <span class="pyramid-label">Serie 1</span>
+          <span class="pyramid-bar" style="--w: 95%"></span>
+          <span class="pyramid-data"><strong>8</strong> reps · peso base · RIR 2</span>
+        </div>
+        <div class="pyramid-row">
+          <span class="pyramid-label">Serie 2</span>
+          <span class="pyramid-bar" style="--w: 75%"></span>
+          <span class="pyramid-data"><strong>6</strong> reps · +5% peso · RIR 1</span>
+        </div>
+        <div class="pyramid-row">
+          <span class="pyramid-label">Serie 3</span>
+          <span class="pyramid-bar" style="--w: 60%"></span>
+          <span class="pyramid-data"><strong>6</strong> reps · mismo peso · RIR 1</span>
+        </div>
+        <div class="pyramid-row">
+          <span class="pyramid-label">Serie 4</span>
+          <span class="pyramid-bar" style="--w: 40%"></span>
+          <span class="pyramid-data"><strong>4</strong> reps · +5% peso · RIR 0–1</span>
+        </div>
+      </div>
+      <p class="pyramid-note">
+        <strong>Ejemplo Press Inclinado:</strong> 8 reps @ 22kg → 6 reps @ 24kg → 6 reps @ 24kg → 4 reps @ 26kg.
+        Cuando el día siguiente puedas hacer las 4 reps con 28kg, todo el esquema subió.
+        <br/><strong>Importante:</strong> el peso lo elegís para que la <em>última rep de cada serie quede casi al fallo</em>. Si llegás sobrado, faltó peso.
+      </p>
+    </div>
+
+    <div class="blocks-howto">
+      <h3>Cómo organizar el mes</h3>
+      <div class="blocks-howto-grid">
+        <div>
+          <div class="howto-week">Semana 1</div>
+          <div class="howto-type howto-strength">Fuerza</div>
+          <div class="howto-detail">Pirámide 8-6-6-4 en los pesados. Aislados 12–15 reps.</div>
+        </div>
+        <div>
+          <div class="howto-week">Semana 2</div>
+          <div class="howto-type howto-strength">Fuerza</div>
+          <div class="howto-detail">Repetir peso o subir si rompiste el techo. Misma pirámide.</div>
+        </div>
+        <div>
+          <div class="howto-week">Semana 3</div>
+          <div class="howto-type howto-hyper">Hipertrofia</div>
+          <div class="howto-detail">Bajás 10% el peso, subís a 10–12 reps. Foco en sentir.</div>
+        </div>
+        <div>
+          <div class="howto-week">Semana 4</div>
+          <div class="howto-type howto-hyper">Hipertrofia</div>
+          <div class="howto-detail">Repetís con +1 rep o +2kg. Cierre del bloque.</div>
+        </div>
+        <div>
+          <div class="howto-week">Semana 5</div>
+          <div class="howto-type howto-deload">Deload</div>
+          <div class="howto-detail">-40% volumen, -10% peso. Recupero activo.</div>
+        </div>
+        <div>
+          <div class="howto-week">Semana 6</div>
+          <div class="howto-type howto-strength">Nuevo bloque</div>
+          <div class="howto-detail">Arrancás otro mesociclo con +2.5–5kg en compuestos.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ROTACIÓN DE EJERCICIOS ============ -->
+  <section id="rotacion" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">ROTACIÓN</span>
+      <h2 class="section-title">Cambiá <span class="accent">ejercicios</span> cada semana</h2>
+      <p class="section-lead">
+        Los <strong>compuestos clave</strong> se mantienen (necesitás progresar el peso). Pero los <strong>accesorios</strong> conviene rotarlos
+        cada semana o cada dos: nuevos estímulos, nuevas fibras, menos chance de estancamiento y de lesión por sobreuso.
+      </p>
+    </div>
+
+    <div class="rotation-table-wrap">
+      <table class="rotation-table">
+        <thead>
+          <tr>
+            <th>Slot</th>
+            <th>Semana A</th>
+            <th>Semana B</th>
+            <th>Semana C</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="rot-slot">Pecho horizontal</td>
+            <td>Press plano barra</td>
+            <td>Press plano mancuernas</td>
+            <td>Press en máquina convergente</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Pecho inclinado</td>
+            <td>Press inclinado mancuernas</td>
+            <td>Press inclinado Smith</td>
+            <td>Press inclinado máquina</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Hombro press</td>
+            <td>Militar sentado mancuernas</td>
+            <td>Press máquina sentado</td>
+            <td>Press Arnold</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Vuelo lateral</td>
+            <td>Mancuerna sentado</td>
+            <td>Polea unilateral</td>
+            <td>Máquina lateral</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Tirón vertical</td>
+            <td>Dominadas / Jalón triángulo</td>
+            <td>Jalón unilateral polea</td>
+            <td>Jalón agarre amplio</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Tirón horizontal</td>
+            <td>Remo Hammer</td>
+            <td>Remo polea unilateral</td>
+            <td>Remo mancuerna pecho apoyado</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Bíceps acortamiento</td>
+            <td>Curl mancuernas</td>
+            <td>Curl predicador máquina</td>
+            <td>Curl barra Z</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Bíceps estiramiento</td>
+            <td>Bayesian curl polea</td>
+            <td>Curl inclinado mancuernas</td>
+            <td>Spider curl</td>
+          </tr>
+          <tr>
+            <td class="rot-slot">Tríceps</td>
+            <td>Polea cuerda</td>
+            <td>Unilateral polea baja overhead</td>
+            <td>Press francés mancuerna</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rotation-note">
+      <strong>Cómo aplicarlo:</strong> elegí una columna y mantenela <strong>2 semanas</strong> (lo justo para registrar progresión real),
+      después pasá a la siguiente. Los compuestos pesados (Sentadilla, RDL, Press Banca, Dominada) <strong>no</strong> se rotan tanto — ahí
+      progresás peso linealmente y solo varías agarre o variante cada 4–6 semanas.
+    </div>
+  </section>
+
+  <!-- ============ VEREDICTO ============ -->
+  <section id="veredicto" class="section">
+    <div class="section-head">
+      <span class="section-num">EL PLAN</span>
+      <h2 class="section-title">Por qué <span class="accent">4 días</span> y no 6</h2>
+      <p class="section-lead">
+        Jugás fútbol, tenis, pádel, corrés y andás en bici diaria. Tu cuerpo ya recibe una bestialidad de carga sistémica.
+        <strong>El 6×PPL te está saboteando</strong>: acumula fatiga, mata la recuperación y no te deja crecer.
+      </p>
+    </div>
+
+    <div class="verdict-grid">
+      <div class="verdict-card verdict-card--bad">
+        <span class="verdict-tag">ACTUAL</span>
+        <h3>PPL 6 días</h3>
+        <ul>
+          <li>Sumás ~12–14h/sem de carga total con deportes</li>
+          <li>Volumen mal distribuido (mucho push, poco pull)</li>
+          <li>WHOOP en amarillo/rojo crónico</li>
+          <li>Cero ventana de supercompensación</li>
+        </ul>
+      </div>
+
+      <div class="verdict-arrow">→</div>
+
+      <div class="verdict-card verdict-card--good">
+        <span class="verdict-tag">RECOMENDADO</span>
+        <h3>Upper/Lower híbrido · 4 días</h3>
+        <ul>
+          <li><strong>2× frecuencia</strong> por grupo muscular (óptimo para hipertrofia)</li>
+          <li>Sesgo a tren superior (espalda + hombros) = look atlético</li>
+          <li>Tren inferior compacto (los deportes ya te lo entrenan)</li>
+          <li>2–3 días libres para fútbol, tenis, pádel y recuperación</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="verdict-note">
+      <strong>¿Mínimo viable?</strong> 3 días/semana en una mala semana. <strong>Óptimo:</strong> 4. <strong>Techo:</strong> 5 sólo si bajás cardio. Más de 5 es contraproducente para vos.
+    </div>
+  </section>
+
+  <!-- ============ INNEGOCIABLES ============ -->
+  <section id="innegociables" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">PILARES</span>
+      <h2 class="section-title">Los <span class="accent">7 innegociables</span></h2>
+      <p class="section-lead">
+        Si un día sólo tenés 30 min, hacé esto. Construyen literalmente el físico que querés. Todo lo demás es accesorio.
+      </p>
+    </div>
+
+    <div class="pillars">
+      <article class="pillar">
+        <div class="pillar-num">01</div>
+        <h3>Dominadas</h3>
+        <p class="pillar-target">Dorsal ancho · Trapecio · Bíceps</p>
+        <p>El rey del físico atlético. Construye la <strong>V-taper</strong> mejor que cualquier ejercicio. Si no podés con tu peso, usá banda o máquina asistida.</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar-num">02</div>
+        <h3>Press Militar Sentado con Mancuernas</h3>
+        <p class="pillar-target">Deltoides anterior · Tríceps</p>
+        <p>Hombros redondos y fuertes en 3D. Sentado con mancuernas: cero riesgo lumbar, mejor rango y trabajás unilateral.</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar-num">03</div>
+        <h3>Remo con Barra</h3>
+        <p class="pillar-target">Dorsal medio · Romboides · Trapecio</p>
+        <p>Densidad y grosor de espalda. Te da postura erguida y ese look de "espalda que ocupa lugar".</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar-num">04</div>
+        <h3>Press Inclinado Mancuernas</h3>
+        <p class="pillar-target">Pecho superior · Hombro anterior</p>
+        <p>Pecho alto = el "pecho de superhéroe" que se nota con remera. Mancuernas > barra para rango y simetría.</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar-num">05</div>
+        <h3>Vuelos Laterales</h3>
+        <p class="pillar-target">Deltoides lateral</p>
+        <p>El ejercicio #1 para que tus hombros se vean <strong>anchos de frente</strong>. Lo que más diferencia un físico flaco de uno armado.</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar-num">06</div>
+        <h3>Face Pulls / Posterior en Banco</h3>
+        <p class="pillar-target">Deltoides posterior · Manguito</p>
+        <p>Tu seguro anti-lesión del hombro. Indispensable cuando hacés tenis y pádel intenso. Posterior con mancuerna en banco si tenés banco libre.</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar-num">07</div>
+        <h3>Peso Muerto Rumano</h3>
+        <p class="pillar-target">Isquios · Glúteos · Espalda baja</p>
+        <p>Cadena posterior atlética sin volverte pesado. Mejor que sentadilla pesada para tu objetivo, previene lesiones jugando fútbol.</p>
+        <div class="pillar-tag">★ Sí o sí</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SEMANA TIPO ============ -->
+  <section id="semana" class="section">
+    <div class="section-head">
+      <span class="section-num">SEMANA</span>
+      <h2 class="section-title">Tu <span class="accent">semana tipo</span></h2>
+      <p class="section-lead">Plantilla flexible. Los días se mueven según cuándo juegues fútbol, tenis o pádel. La única regla: <strong>nunca dos días pesados de gimnasio seguidos sin chequear WHOOP</strong>.</p>
+    </div>
+
+    <div class="week-grid">
+      <div class="week-day week-gym">
+        <div class="day-label">LUN</div>
+        <div class="day-type">GYM</div>
+        <div class="day-name">Push</div>
+        <div class="day-icon">💪</div>
+      </div>
+      <div class="week-day week-gym">
+        <div class="day-label">MAR</div>
+        <div class="day-type">GYM</div>
+        <div class="day-name">Pull</div>
+        <div class="day-icon">🔱</div>
+      </div>
+      <div class="week-day week-sport">
+        <div class="day-label">MIÉ</div>
+        <div class="day-type">DEPORTE</div>
+        <div class="day-name">Tenis / Pádel</div>
+        <div class="day-icon">🎾</div>
+      </div>
+      <div class="week-day week-gym">
+        <div class="day-label">JUE</div>
+        <div class="day-type">GYM</div>
+        <div class="day-name">Lower</div>
+        <div class="day-icon">🦵</div>
+      </div>
+      <div class="week-day week-gym">
+        <div class="day-label">VIE</div>
+        <div class="day-type">GYM · CLAVE</div>
+        <div class="day-name">Upper</div>
+        <div class="day-icon">⚡</div>
+      </div>
+      <div class="week-day week-sport">
+        <div class="day-label">SÁB</div>
+        <div class="day-type">DEPORTE</div>
+        <div class="day-name">Fútbol</div>
+        <div class="day-icon">⚽</div>
+      </div>
+      <div class="week-day week-rest">
+        <div class="day-label">DOM</div>
+        <div class="day-type">RECUPERACIÓN</div>
+        <div class="day-name">Movilidad · Caminata</div>
+        <div class="day-icon">🧘</div>
+      </div>
+    </div>
+
+    <div class="week-notes">
+      <div class="note-card">
+        <div class="note-title">🚲 ¿Y la bici diaria?</div>
+        <p>Sirve como calentamiento, no como cardio. Mantenela suave (zona 2). En día de piernas, hacela <strong>después</strong>, no antes.</p>
+      </div>
+      <div class="note-card">
+        <div class="note-title">🏃 ¿Cuándo correr?</div>
+        <p>Martes o jueves <strong>post-gimnasio</strong>, o sábado suave. Nunca el día antes ni el mismo día de Lower. Máx 2× semana, 20–35 min.</p>
+      </div>
+      <div class="note-card">
+        <div class="note-title">🎾 Tenis/Pádel</div>
+        <p>Cuentan como entrenamiento sistémico. Si jugaste 2h intensas, reducí volumen de gym 30% al día siguiente o movételo un día.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRESIÓN ============ -->
+  <section id="progresion" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">PROGRESIÓN</span>
+      <h2 class="section-title">Sobrecarga <span class="accent">progresiva</span></h2>
+      <p class="section-lead">Sin esto no crecés. Es <strong>la regla #1 de la hipertrofia</strong>: la señal que le decís a tu cuerpo de que necesita ser más grande/fuerte que la semana pasada.</p>
+    </div>
+
+    <div class="prog-grid">
+      <div class="prog-card">
+        <div class="prog-num">01</div>
+        <h3>Doble Progresión</h3>
+        <p>Cada ejercicio tiene un <strong>rango de reps</strong> (ej: 8–10). Trabajás así:</p>
+        <ul>
+          <li><strong>Sem 1:</strong> 4×8 con 30kg (RIR 2)</li>
+          <li><strong>Sem 2:</strong> 4×9 con 30kg</li>
+          <li><strong>Sem 3:</strong> 4×10 con 30kg (techo)</li>
+          <li><strong>Sem 4:</strong> subís a 32.5kg, volvés a 4×8</li>
+        </ul>
+        <p class="prog-note">→ Subís peso sólo cuando completás <strong>todas las series</strong> con la rep máxima del rango y técnica limpia.</p>
+      </div>
+
+      <div class="prog-card">
+        <div class="prog-num">02</div>
+        <h3>RIR (Reps in Reserve)</h3>
+        <p>Mide qué tan cerca del fallo entrenás. <strong>Hipertrofia óptima: RIR 0–3.</strong></p>
+        <ul>
+          <li><strong>RIR 0:</strong> al fallo (sólo último set de aislamiento)</li>
+          <li><strong>RIR 1–2:</strong> ideal para compuestos pesados</li>
+          <li><strong>RIR 3:</strong> primeras semanas de bloque, o WHOOP amarillo</li>
+          <li><strong>RIR 4+:</strong> calentamiento o deload</li>
+        </ul>
+        <p class="prog-note">→ Si pensás "podía hacer 5 más", estás dejando crecimiento en la mesa.</p>
+      </div>
+
+      <div class="prog-card">
+        <div class="prog-num">03</div>
+        <h3>Mesociclo de 6 semanas</h3>
+        <p>Tu progresión NO es lineal infinita. Trabajás en bloques:</p>
+        <ul>
+          <li><strong>Sem 1–2:</strong> Acumulación (RIR 3)</li>
+          <li><strong>Sem 3–4:</strong> Intensificación (RIR 2)</li>
+          <li><strong>Sem 5:</strong> Pico (RIR 1, PRs)</li>
+          <li><strong>Sem 6:</strong> <span class="highlight">Deload</span> (-40% volumen)</li>
+        </ul>
+        <p class="prog-note">→ Después del deload arrancás nuevo bloque con +5kg en compuestos.</p>
+      </div>
+
+      <div class="prog-card">
+        <div class="prog-num">04</div>
+        <h3>Llevá registro</h3>
+        <p>Lo que no se mide no se progresa. Anotá <strong>cada sesión</strong>: peso, reps, RIR, cómo te sentiste.</p>
+        <ul>
+          <li>App: Strong, Hevy, FitNotes (gratis)</li>
+          <li>O cuaderno físico al lado tuyo</li>
+          <li>Revisá antes de cada serie tu marca anterior</li>
+        </ul>
+        <p class="prog-note">→ Sin registro entrenás a ciegas. Esto sólo te puede sumar 30% de progreso/año.</p>
+      </div>
+    </div>
+
+    <div class="weights-callout">
+      <h3>Tus pesos actuales vs realidad</h3>
+      <p>Honestidad técnica: tus pesos están <strong>bajos para tu nivel</strong>. No es crítica — es información. Con 3–4 meses + sobrecarga progresiva, deberías estar acá:</p>
+      <table class="weights-table">
+        <thead>
+          <tr><th>Ejercicio</th><th>Actual</th><th>Meta 3 meses</th><th>Meta 6 meses</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Press banca (8–10 reps)</td><td>50 kg</td><td>65–70 kg</td><td>80–90 kg</td></tr>
+          <tr><td>Press militar (6–8 reps)</td><td>16 kg mancuernas</td><td>22 kg c/lado</td><td>28–30 kg c/lado</td></tr>
+          <tr><td>Remo barra (8–10 reps)</td><td>25 kg</td><td>50–60 kg</td><td>70–80 kg</td></tr>
+          <tr><td>Sentadilla (6–8 reps)</td><td>50 kg</td><td>80–90 kg</td><td>110–120 kg</td></tr>
+          <tr><td>Dominadas</td><td>—</td><td>6–8 limpias</td><td>10–12 + lastre</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ WHOOP ============ -->
+  <section id="whoop" class="section">
+    <div class="section-head">
+      <span class="section-num">RECUPERACIÓN</span>
+      <h2 class="section-title">Protocolo <span class="accent">WHOOP</span></h2>
+      <p class="section-lead">El músculo crece <strong>en el descanso</strong>, no en el gimnasio. Este es el árbol de decisión cada mañana antes de ir al gym.</p>
+    </div>
+
+    <div class="whoop-tree">
+      <div class="whoop-card whoop-green">
+        <div class="whoop-bar"></div>
+        <div class="whoop-pct">67–100%</div>
+        <div class="whoop-status">VERDE · LISTO</div>
+        <ul>
+          <li>Sesión completa, todo el volumen</li>
+          <li>Buscá PR (récord personal)</li>
+          <li>RIR 1–2, intensidad máxima</li>
+          <li>Día perfecto para Lower o Push pesado</li>
+        </ul>
+      </div>
+
+      <div class="whoop-card whoop-yellow">
+        <div class="whoop-bar"></div>
+        <div class="whoop-pct">34–66%</div>
+        <div class="whoop-status">AMARILLO · CUIDADO</div>
+        <ul>
+          <li>Hacé la sesión pero <strong>reducí 1 serie</strong> por ejercicio</li>
+          <li>RIR 2–3 (alejate del fallo)</li>
+          <li>No subas peso esta sesión</li>
+          <li>Si pensabas correr/jugar → moverlo</li>
+        </ul>
+      </div>
+
+      <div class="whoop-card whoop-red">
+        <div class="whoop-bar"></div>
+        <div class="whoop-pct">0–33%</div>
+        <div class="whoop-status">ROJO · RECUPERACIÓN</div>
+        <ul>
+          <li><strong>No gimnasio.</strong> Movilidad + caminata 30 min</li>
+          <li>Cero deportes intensos</li>
+          <li>Bici muy suave OK (zona 1)</li>
+          <li>Hidratación + proteína + 8h sueño</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="whoop-rules">
+      <h3>Reglas adicionales de carga</h3>
+      <div class="rule-grid">
+        <div class="rule">
+          <div class="rule-icon">📊</div>
+          <div><strong>Strain diario objetivo:</strong> 12–16 en días de gym. >18 indica demasiada carga combinada.</div>
+        </div>
+        <div class="rule">
+          <div class="rule-icon">😴</div>
+          <div><strong>Sueño &lt; 6 hs:</strong> bajá intensidad 30% o movételo el día. Sueño = #1 factor de hipertrofia.</div>
+        </div>
+        <div class="rule">
+          <div class="rule-icon">💓</div>
+          <div><strong>HRV 20%+ debajo de baseline:</strong> rojo aunque el recovery diga verde. Confía en HRV.</div>
+        </div>
+        <div class="rule">
+          <div class="rule-icon">🎾</div>
+          <div><strong>Tenis/Pádel 2+ hs intensas:</strong> esa noche NO Push. Hombro ya quedó cargado, dejá que se recupere.</div>
+        </div>
+        <div class="rule">
+          <div class="rule-icon">⚽</div>
+          <div><strong>Fútbol/tenis intenso:</strong> al día siguiente <strong>no Lower</strong>. Movételo a Pull o Upper.</div>
+        </div>
+        <div class="rule">
+          <div class="rule-icon">📈</div>
+          <div><strong>3 días en amarillo:</strong> meté un día completo de descanso, sin importar el plan.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REGLAS DE ORO ============ -->
+  <section id="reglas" class="section section-alt">
+    <div class="section-head">
+      <span class="section-num">REGLAS</span>
+      <h2 class="section-title">Las 10 <span class="accent">reglas de oro</span></h2>
+    </div>
+
+    <ol class="rules-list">
+      <li>
+        <span class="rule-num">01</span>
+        <div><strong>Comé como si quisieras crecer.</strong> +200–400 kcal sobre tu mantenimiento. Apuntá a <strong>1.8–2.2 g proteína por kg/día</strong>. Sin esto, nada importa.</div>
+      </li>
+      <li>
+        <span class="rule-num">02</span>
+        <div><strong>Dormí 7–9 hs. Innegociable.</strong> El 70% de tu testosterona y GH se libera durmiendo.</div>
+      </li>
+      <li>
+        <span class="rule-num">03</span>
+        <div><strong>Llevá registro de cada serie.</strong> App o cuaderno. Sin esto, entrenás a ciegas.</div>
+      </li>
+      <li>
+        <span class="rule-num">04</span>
+        <div><strong>Calentá 10–12 min.</strong> Cardio suave + movilidad + activación + sets de aproximación en el primer compuesto. <a href="#calentamiento" class="link-inline">Protocolo completo →</a></div>
+      </li>
+      <li>
+        <span class="rule-num">05</span>
+        <div><strong>Técnica antes que peso.</strong> 8 reps perfectas valen más que 12 con impulso.</div>
+      </li>
+      <li>
+        <span class="rule-num">06</span>
+        <div><strong>Respetá los descansos.</strong> 2:30 en compuestos no es opcional. Descansar 60s en sentadilla pesada = cardio con barra.</div>
+      </li>
+      <li>
+        <span class="rule-num">07</span>
+        <div><strong>Hidratá: 3–4 litros/día.</strong> Más en días de deporte intenso o calor. Deshidratación leve baja fuerza 10%+.</div>
+      </li>
+      <li>
+        <span class="rule-num">08</span>
+        <div><strong>Reducí alcohol.</strong> Cada noche de alcohol = 1–2 días de recuperación perdidos. WHOOP lo marca rojo.</div>
+      </li>
+      <li>
+        <span class="rule-num">09</span>
+        <div><strong>Tomá fotos cada 4 semanas.</strong> El espejo miente, la balanza miente. Las fotos comparadas no.</div>
+      </li>
+      <li>
+        <span class="rule-num">10</span>
+        <div><strong>Paciencia.</strong> Un físico atlético real son <strong>12–18 meses</strong> de constancia, no 12 semanas.</div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ COMIDAS ============ -->
+  <section id="comidas" class="section">
+    <div class="section-head">
+      <span class="section-num">COMIDAS</span>
+      <h2 class="section-title">Tu <span class="accent">diario de comidas</span></h2>
+      <p class="section-lead">
+        Si no contás <strong>kcal y proteína</strong>, no estás haciendo bulking — estás comiendo. Apuntá a <strong>2.800 kcal</strong> y <strong>160 g proteína</strong>
+        (ajustá según tu peso: 1.8–2.2 g/kg). Lo guardado queda en tu navegador, no se sube a ningún lado.
+      </p>
+    </div>
+
+    <div class="meals-wrap">
+      <div class="meals-left">
+        <div class="meals-date" id="mealsDateLabel">Hoy</div>
+        <h3>Total del día</h3>
+
+        <div class="meals-totals">
+          <div class="meals-total">
+            <div class="meals-total-label">Kcal</div>
+            <div class="meals-total-num"><span id="mealsTotalKcal">0</span><small>/ 2.800</small></div>
+            <div class="meals-bar"><span class="meals-bar-fill kcal" id="mealsKcalBar"></span></div>
+          </div>
+          <div class="meals-total">
+            <div class="meals-total-label">Proteína</div>
+            <div class="meals-total-num"><span id="mealsTotalProtein">0</span><small>g / 160g</small></div>
+            <div class="meals-bar"><span class="meals-bar-fill protein" id="mealsProteinBar"></span></div>
+          </div>
+        </div>
+
+        <form class="meals-form" id="mealsForm" autocomplete="off">
+          <label>
+            <span>Comida</span>
+            <input type="text" name="name" placeholder="ej: 4 huevos + avena" maxlength="60" required />
+          </label>
+          <label>
+            <span>Kcal</span>
+            <input type="number" name="kcal" min="0" max="3000" placeholder="450" required />
+          </label>
+          <label>
+            <span>Proteína (g)</span>
+            <input type="number" name="protein" min="0" max="300" placeholder="35" required />
+          </label>
+          <label>
+            <span>Hora</span>
+            <input type="text" name="time" placeholder="9:30" maxlength="8" />
+          </label>
+          <button type="submit">+ Agregar</button>
+        </form>
+
+        <div class="meals-quick-row">
+          <span class="meals-quick-label">Atajos comunes:</span>
+          <button type="button" class="meal-quick" data-name="4 huevos + avena 80g" data-kcal="620" data-protein="38">Desayuno fuerte</button>
+          <button type="button" class="meal-quick" data-name="Pollo 200g + arroz 200g" data-kcal="540" data-protein="52">Pollo + arroz</button>
+          <button type="button" class="meal-quick" data-name="Carne 200g + papa" data-kcal="560" data-protein="48">Carne + papa</button>
+          <button type="button" class="meal-quick" data-name="Whey 1 scoop + leche" data-kcal="180" data-protein="28">Batido whey</button>
+          <button type="button" class="meal-quick" data-name="Yogur griego + frutos secos" data-kcal="320" data-protein="22">Snack proteico</button>
+          <button type="button" class="meal-quick" data-name="Atún 1 lata + galletas arroz" data-kcal="280" data-protein="32">Atún rápido</button>
+        </div>
+
+        <div class="meals-disclaimer">
+          <strong>Tip:</strong> los valores son aproximados. Si querés precisión real, pesá la comida y usá MyFitnessPal una semana — vas a calibrar el ojo y después podés volver a tirar a ojo.
+        </div>
+      </div>
+
+      <div class="meals-right">
+        <h3>Comidas de hoy</h3>
+        <div class="meals-empty" id="mealsEmpty">
+          Todavía no agregaste comidas hoy. Empezá por el desayuno.
+        </div>
+        <ul class="meals-list" id="mealsList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">~</span>
+          <span class="brand-text">GYM<br/>RUTINE</span>
+        </div>
+        <p class="footer-tag">El físico que querés, sin la playa. Construido para tu fisiología, tu deporte y tu objetivo. No para Instagram.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h5>Recordá</h5>
+          <ul>
+            <li>4 días de gym mínimo · 5 máximo</li>
+            <li>2× frecuencia por grupo muscular</li>
+            <li>Warm-up 10–12 min, sin excepción</li>
+            <li>2 series en compuestos pesados, RIR 0–1</li>
+            <li>Cambiá accesorios cada 2 semanas</li>
+            <li>WHOOP manda</li>
+          </ul>
+        </div>
+        <div>
+          <h5>Próxima evaluación</h5>
+          <ul>
+            <li>Semana 2: revisar pesos y rotación</li>
+            <li>Semana 4: fotos + medidas + pesos</li>
+            <li>Semana 6: deload + nuevo bloque</li>
+            <li>Semana 12: comparativa antes/después</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>v2.0 · revisado con feedback de Fabrizio Grasso · imágenes: free-exercise-db (CC0)</span>
+      <span>Espalda como una puerta.</span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2.3"></script>
+</body>
+</html>
